@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(185, 99, 1);
+    font-family: comfortaa
+}
+@font-face{
+    font-family: comfortaa;
+    src: url(Deutsch\ Gothic.ttf);
+}
+.btn-group{
+    color: yellow;
+}
+
